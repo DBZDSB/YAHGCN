@@ -1,2 +1,2 @@
 # YAHGCN
-该项目包含了论文A geometric transformation method and a graph convolutional network model for skeleton-based auxiliary diagnosis of Parkinson's disease的代码
+This project contains the code for the study titled “A Geometric Transformation Method and a Graph Convolutional Network Model for Skeleton-Based Auxiliary Diagnosis of Parkinson’s Disease.”
